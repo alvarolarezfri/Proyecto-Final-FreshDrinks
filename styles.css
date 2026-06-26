@@ -1,4 +1,7 @@
 /* ============ RESET ============= */
+html {
+    scroll-behavior: smooth;
+}
 *{
     margin: 0;
     padding: 0;
@@ -106,19 +109,20 @@ body{
     margin-bottom: 30px;
 }
 
-.hero-texto button{
+.hero-texto button {
     background-color: #39a935;
     color: white;
-
     border: none;
     padding: 15px 35px;
-
     border-radius: 10px;
-
     font-size: 18px;
     cursor: pointer;
+    transition: 0.3s; /* Esto hace que el cambio sea suave */
+}
 
-    transition: 0.3s;
+.hero-texto button:hover {
+    background-color: #2d7d2f;
+    transform: scale(1.05);
 }
 
 /* =============== IMAGEN ============== */
@@ -212,339 +216,110 @@ body{
     transition: 0.3s;
     width: 100%;
 }
-/* ================== RESEÑAS ============= */
-
-.resenias{
-    padding: 60px 80px;
-    text-align: center;
-    background: #f5f5f5;
+.card-producto button:hover {
+    background: #2d7d2f;
 }
 
-.resenias h2{
+/* ====================== RESEÑAS ======================= */
+.resenias {
+    padding: 60px 80px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.resenias h2 {
     font-size: 40px;
     margin-bottom: 10px;
 }
 
-.resenias p{
+.resenias p {
     color: gray;
     margin-bottom: 40px;
 }
 
-.contenedor-resenias{
+.contenedor-resenias {
     display: flex;
     justify-content: center;
-    gap: 25px;
+    gap: 30px;
     flex-wrap: wrap;
 }
 
-.resenias-card{
-    width: 300px;
+.resenias-card {
     background: white;
-    padding: 25px;
+    padding: 30px;
     border-radius: 15px;
-    box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.05);
+    width: 300px;
+    text-align: left;
 }
 
-.estrellas{
-    color: gold;
-    font-size: 22px;
+.estrellas {
+    color: #ffbd27;
     margin-bottom: 15px;
 }
 
-.resenias-card h4{
-    margin-top: 20px;
-    color: #37a537;
-}
-/* ============= HOVER BOTONES ========== */
-
-.hero-texto button:hover{
-    background-color: #2d7d2f;
+.resenias-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 22px;
+    margin-bottom: 20px;
+    font-style: italic;
 }
 
-.card-producto button:hover{
-    background-color: #2d7d2f;
-}
-/* ============ USUARIO RESEÑAS ======== */
-
-.usuario{
+.usuario {
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin-top: 20px;
+    gap: 15px;
 }
 
-.usuario img{
+.usuario img {
     width: 50px;
     height: 50px;
     border-radius: 50%;
     object-fit: cover;
 }
 
-.usuario h4{
-    color: #37a537;
-}
-/* ============ CONTACTO ====================== */
-
-.contacto{
-    padding: 60px 80px;
-    text-align: center;
-    background: white;
-}
-
-.contacto h2{
-    font-size: 40px;
-    margin-bottom: 10px;
-}
-
-.contacto p{
-    color: gray;
-    margin-bottom: 40px;
-}
-
-.formulario{
-    max-width: 600px;
-    margin: auto;
-
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.formulario input,
-.formulario textarea{
-    padding: 15px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-
+.usuario h4 {
     font-size: 16px;
+    color: #111;
 }
 
-.formulario textarea{
-    min-height: 150px;
-    resize: none;
-}
-
-.formulario button{
-    background: #37a537;
-    color: white;
-
-    border: none;
-    padding: 15px;
-
-    border-radius: 10px;
-    font-size: 18px;
-
-    cursor: pointer;
-    transition: 0.3s;
-}
-.formulario button:hover{
-    background-color: #2d7d2f;
-}
-
-/* ================ FOOTER ==================== */
-
-.footer{
-    background: #111;
-    color: white;
-
-    padding: 50px 80px;
-
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 30px;
-}
-
-.footer-box{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.footer-box h3,
-.footer-box h4{
-    color: #37a537;
-}
-
-.footer-box a{
-    text-decoration: none;
-    color: white;
-    transition: 0.3s;
-}
-
-.footer-box a:hover{
-    color: #37a537;
-}
-
-.social{
-    display: flex;
-    gap: 15px;
-    font-size: 22px;
-}
-
-.social i{
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.social i:hover{
-    color: #37a537;
-}
- 
-/* =============== RESPONSIVE ===================== */
-
-.mobile{
-    display: none;
-}
-
-.close{
-    display: none;
-}
-
-@media(max-width: 992px){
-
-    .header{
-        padding: 20px;
-    }
-
-    .hero{
-        flex-direction: column;
-        text-align: center;
-        gap: 40px;
-    }
-
-    .hero-texto{
-        width: 100%;
-    }
-
-    .hero-texto h1{
-        font-size: 55px;
-        line-height: 65px;
-    }
-
-    .hero-img{
-        width: 80%;
-    }
-
-    .productos,
-    .resenias,
-    .contacto{
-        padding: 60px 20px;
-    }
-
-    .footer{
-        padding: 40px 20px;
-    }
-}
-
-@media(max-width: 768px){
-
-    .navbar{
-        gap: 20px;
-    }
-
-    .hero{
-        padding: 40px 20px;
-    }
-
-    .hero-texto h1{
-        font-size: 42px;
-        line-height: 50px;
-    }
-
-    .hero-texto h3{
-        font-size: 22px;
-    }
-
-    .hero-texto p{
-        font-size: 18px;
-    }
-
-    .hero-img{
-        width: 100%;
-    }
-
-    .footer{
-        flex-direction: column;
-    }
-}
-
-@media(max-width: 576px){
-
-    .header{
-        flex-direction: column;
-        gap: 20px;
-    }
-    .logo{
-    font-size: 26px;
-    }
-    .navbar{
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-    }
-
-    .hero-texto h1{
-        font-size: 34px;
-        line-height: 42px;
-    }
-
-    .productos h2,
-    .resenias h2,
-    .contacto h2{
-        font-size: 32px;
-    }
-
-    .card-producto{
-        width: 100%;
-        max-width: 280px;
-    }
-
-    .resenias-card{
-        width: 100%;
-    }
-}
-/* ==================== NEWSLETTER  ==================== */
-#newsletter {
+/* ==================== NEWSLETTER / CONTACTO ==================== */
+#newsletter, #contacto {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    background-color: #37a537 !important; 
+    background-color: #37a537 !important;
     padding: 40px 80px;
     gap: 20px;
     width: 100%;
 }
 
-#newsletter .newstext h4 {
+#newsletter .newstext h4, #contacto .newstext h4 {
     font-size: 22px;
     font-weight: 700;
     color: #fff;
     margin-bottom: 5px;
 }
 
-#newsletter .newstext p {
+#newsletter .newstext p, #contacto .newstext p {
     font-size: 14px;
     font-weight: 600;
     color: #f0f0f0;
     margin: 0;
 }
 
-#newsletter .newstext p span {
-    color: #ffbd27; 
+#newsletter .newstext p span, #contacto .newstext p span {
+    color: #ffbd27;
 }
 
-#newsletter .form {
+#newsletter .form, #contacto .form {
     display: flex;
     width: 40%;
-    align-items: center; 
 }
 
-#newsletter .form input {
+#newsletter .form input, #contacto .form input {
     height: 45px;
     padding: 0 20px;
     font-size: 14px;
@@ -552,12 +327,11 @@ body{
     border: none;
     border-radius: 4px 0 0 4px;
     outline: none;
-    margin: 0;
 }
 
-#newsletter .form button {
+#newsletter .form button, #contacto .form button {
     height: 45px;
-    background-color:#111 !important; 
+    background-color: #111 !important;
     color: #fff !important;
     white-space: nowrap;
     border-radius: 0 4px 4px 0 !important;
@@ -566,17 +340,220 @@ body{
     font-weight: 600;
     border: none !important;
     cursor: pointer;
-    margin: 0 !important; 
-    top: 0 !important; 
-    position: relative !important;
+    transition: 0.3s;
 }
 
-#newsletter .form button:hover {
-    background-color: #11462f !important;
+#newsletter .form button:hover, #contacto .form button:hover {
+    background-color: #222 !important;
+    transform: scale(1.03);
 }
 
-/* ==================== RESPONSIVE NEWSLETTER ==================== */
+#newsletter .form button:active, #contacto .form button:active {
+    transform: scale(0.98);
+}
+
 @media (max-width: 769px) {
+    #newsletter, #contacto {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px;
+    }
+    #newsletter .form, #contacto .form {
+        width: 100%;
+    }
+}
+/* ==================== FOOTER ==================== */
+.footer {
+    background-color: #111;
+    padding: 60px 80px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-box h3 {
+    color: #37a537;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.footer-box h4 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    color: #999;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.footer-box a {
+    display: block;
+    color: #999;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #37a537;
+    padding-left: 5px;
+}
+
+.social i {
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social i:hover {
+    color: #37a537;
+}
+
+/* ==================== SECCIÓN EXCLUSIVA DEL CARRITO ==================== */
+.contenedor-carrito {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.05);
+}
+
+.img-carrito-contenedor {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.img-carrito-contenedor img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+.info-item-carrito {
+    flex-grow: 1;
+    margin-left: 20px;
+    text-align: left;
+}
+
+.info-item-carrito h4 {
+    margin: 0;
+    font-size: 18px;
+    color: #111;
+}
+
+.info-item-carrito p {
+    margin: 5px 0 0 0;
+    color: gray;
+    font-size: 14px;
+}
+
+.precio-item-carrito {
+    font-size: 20px;
+    color: #37a537;
+    font-weight: bold;
+    margin-right: 25px;
+}
+
+.btn-eliminar-carrito {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 5px;
+}
+
+.btn-eliminar-carrito:hover {
+    transform: scale(1.2);
+}
+
+.carrito-vacio {
+    text-align: center;
+    font-size: 18px;
+    margin: 40px 0;
+    color: gray;
+}
+
+/* Caja del Total General */
+.total-seccion {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.total-seccion h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.total-seccion span {
+    color: #37a537;
+    font-weight: bold;
+}
+
+.btn-pagar {
+    background-color: #37a537;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-pagar:hover {
+    background-color: #2d7d2f;
+}
+
+/* ==================== RESPONSIVE GENERAL ==================== */
+@media (max-width: 769px) {
+    .hero {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .hero-texto {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .hero-texto h1 {
+        font-size: 45px;
+        line-height: 55px;
+    }
+    .hero-img {
+        width: 100%;
+    }
     #newsletter {
         flex-direction: column;
         align-items: flex-start;
@@ -584,5 +561,106 @@ body{
     }
     #newsletter .form {
         width: 100%;
+    }
+    .footer {
+        padding: 40px 20px;
+    }
+    .item-carrito {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .info-item-carrito {
+        margin-left: 0;
+        text-align: center;
+    }
+    .precio-item-carrito {
+        margin-right: 0;
+    }
+}
+/* ==================== NOTIFICACIONES FLOTANTES (TOAST) ==================== */
+#notificacion-contenedor {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.toast-notificacion {
+    background-color: #37a537;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    animation: deslizarEntrada 0.5s ease forward;
+}
+
+@keyframes deslizarEntrada {
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+/* ==================== ESTILOS ADICIONALES DEL MENÚ MOBILE ==================== */
+
+.mobile {
+    display: none;
+    align-items: center;
+}
+
+.mobile i {
+    color: #111;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media (max-width: 769px) {
+    .mobile {
+        display: flex; 
+    }
+
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        right: -300px; 
+        height: 100vh;
+        width: 300px;
+        background-color: white;
+        box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+        padding: 80px 0 0 40px;
+        gap: 30px;
+        transition: 0.3s ease; 
+        z-index: 1000;
+    }
+
+    .navbar.active {
+        right: 0;
+    }
+
+    .navbar .close {
+        position: absolute;
+        top: 25px;
+        left: 30px;
+    }
+
+    .navbar .close i {
+        color: #111;
+        font-size: 24px;
     }
 }

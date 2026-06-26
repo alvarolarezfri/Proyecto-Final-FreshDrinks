@@ -1,92 +1,38 @@
-# Fresh Drinks Store 🥤
-
-Pre entrega realizada con **HTML5** y **CSS**.
-
-## 📌 Descripción
-
-Fresh Drinks Store es una landing page responsive para una tienda de bebidas.
-Incluye:
-
-* Header con navegación
-* Hero principal
-* Sección de productos
-* Reseñas de clientes
-* Formulario de contacto
-* Footer con redes sociales
-
-El proyecto fue desarrollado sin JavaScript, utilizando únicamente HTML y CSS.
+# Fresh Drinks Store 🍹
 
 ---
 
-## 🛠 Tecnologías utilizadas
+## 1. Descripción del proyecto
 
-* HTML5
-* CSS.
-* Flexbox
-* Media Queries
-* Font Awesome
+Este proyecto consiste en una **Landing Page interactiva** enfocada en la promoción y simulación de venta de bebidas naturales y energéticas. Fue desarrollado como la entrega final para el trayecto de **Frontend JavaScript de Talento Tech (Buenos Aires)** para la **Comisión 26125**.
 
----
-
-## 📱 Diseño Responsive
-
-El sitio se adapta a diferentes tamaños de pantalla:
-
-* Desktop
-* Tablet
-* Mobile
-
-Se utilizaron Media Queries para mejorar la experiencia en dispositivos pequeños.
+La aplicación cuenta con las siguientes características implementadas según los niveles requeridos:
+* **Estructura y Estilos:** Diseño de Landing Page con navegación interna funcional hacia sus distintas secciones (`#productos`, `#resenias`, `#contacto`), estilos CSS propios, uso de Flexbox y diseño responsive con menú hamburguesa para dispositivos móviles.
+* **Asincronismo:** Renderizado dinámico del catálogo de productos expuesto en la Landing Page, consumiendo un archivo de datos local (`productos.json`) mediante JavaScript asincrónico (`fetch` y `async/await`).
+* **Persistencia y Feedback:** Gestión de un carrito de compras dinámico (agregar y eliminar elementos en tiempo real), almacenamiento persistente de datos mediante `localStorage` (para los productos seleccionados y los correos registrados) y notificaciones interactivas visuales (Toasts) personalizadas en CSS sin alertas nativas.
 
 ---
 
-## 📂 Estructura del proyecto
+## 2. Tecnologías utilizadas
 
-```bash
-FreshDrinks/
-│
-├── index.html
-├── styles.css
-│
-├── img/
-│   ├── banner/
-│   ├── productos/
-│   └── people/
-```
+El desarrollo de la Landing Page se realizó utilizando tecnologías nativas estándar de la industria:
+
+* **HTML5:** Estructuración semántica de las secciones de la página de aterrizaje y la vista del carrito.
+* **CSS3:** Diseño visual propio, Box Model, Flexbox para la distribución adaptativa, efectos de interacción (`:hover`/`:active`) y animaciones personalizadas.
+* **JavaScript (ES6+):** Manipulación dinámica del DOM, gestión de eventos del formulario y botones, persistencia en Web Storage (`localStorage`) y consumo asincrónico de datos locales.
 
 ---
 
-## 🎨 Características principales
+## 3. Instrucciones para visualizar el proyecto
 
-* Diseño moderno y limpio
-* Tarjetas de productos con efecto hover
-* Sección de reseñas
-* Formulario estilizado
-* Footer con enlaces y redes sociales
-* Totalmente responsive
+Para ejecutar y visualizar esta Landing Page en su entorno local, siga los pasos a continuación:
 
----
+1. **Clonar el repositorio público de GitHub:**
+   ```bash
+   git clone *https://github.com/alvarolarezfri/Proyecto-Final-FreshDrinks.git*
 
-## 🚀 Cómo usar el proyecto
+2. Abrir el proyecto:
+Abra la carpeta raíz utilizando un editor de código (como Visual Studio Code).
 
-1. Descargar o clonar el repositorio.
-2. Abrir la carpeta del proyecto.
-3. Ejecutar el archivo `index.html` en el navegador.
-
----
-
-## 📚 Objetivo de la pre entrega
-
-Practicar:
-
-* Maquetación web
-* Flexbox
-* Responsive Design
-* Organización de código HTML y CSS
-* Uso de clases y secciones semánticas
-
----
-
-## 👨‍💻 Autor
-
-Pre entrega desarrollada por Álvaro Larez.
+3. Iniciar con un Servidor Local:
+Dado que el proyecto utiliza la API fetch para cargar el archivo productos.json de forma asincrónica, el navegador requiere que se ejecute bajo un protocolo de servidor para evitar restricciones de seguridad (CORS). Se recomienda utilizar la extensión Live Server de VS Code o similar para levantar el sitio de manera local.   

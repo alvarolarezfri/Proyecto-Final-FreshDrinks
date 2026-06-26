@@ -35,6 +35,8 @@
 
             <li><a href="#contacto">Contacto</a></li>
 
+            <li><a href="pages/carrito.html"><i class="fa-solid fa-cart-shopping"></i> Carrito</a></li>
+
             <!-- ========CERRAR MOBILE========= -->
             <li class="close">
                 <a href="#">
@@ -99,98 +101,7 @@
     <h2>Nuestros Productos</h2>
     <p>Elegí tus favoritas</p>
 
-    <div class="contenedor-productos">
-
-        <!-- ========= PRODUCTO 1 ========= -->
-        <div class="card-producto">
-
-            <img src="img/productos/coca.png" alt="Coca Cola">
-
-            <h3>Coca Cola Clásica</h3>
-
-            <p>Lata 355ml</p>
-
-            <span>$1.200</span>
-
-            <button>Agregar</button>
-
-        </div>
-
-        <!-- ========== PRODUCTO 2 ======== -->
-        <div class="card-producto">
-
-            <img src="img/productos/powerade.png" alt="Powerade">
-
-            <h3>Powerade</h3>
-
-            <p>Frutos Cítricos 500ml</p>
-
-            <span>$1.500</span>
-
-            <button>Agregar</button>
-
-        </div>
-
-        <!-- ============ PRODUCTO 3 ======= -->
-        <div class="card-producto">
-
-            <img src="img/productos/monster.png" alt="Monster">
-
-            <h3>Monster Energy</h3>
-
-            <p>Lata 473ml</p>
-
-            <span>$2.300</span>
-
-            <button>Agregar</button>
-
-        </div>
-
-        <!-- =========== PRODUCTO 4 ========= -->
-        <div class="card-producto">
-
-            <img src="img/productos/sprite.png" alt="Sprite">
-
-            <h3>Sprite</h3>
-
-            <p>Botella 500ml</p>
-
-            <span>$1.200</span>
-
-            <button>Agregar</button>
-
-        </div>
-
-        <!-- ========== PRODUCTO 5 =========== -->
-           <div class="card-producto">
-
-           <img src="img/productos/cepita.png" alt="Cepita">
-
-           <h3>Cepita Naranja</h3>
-
-           <p>Botella 1.5L</p>
-
-           <span>$2.800</span>
-
-           <button>Agregar</button>
-
-        </div>
-
-        <!-- =========== PRODUCTO 6 ========= -->
-        <div class="card-producto">
-
-           <img src="img/productos/agua.png" alt="Agua">
-
-           <h3>Agua Andes</h3>
-
-           <p>Sin gas 1.5L</p>
-
-           <span>$1.000</span>
-
-           <button>Agregar</button>
-
-        </div>
-    </div>
+    <div class="contenedor-productos"></div>
 
 </section>
 
@@ -260,15 +171,15 @@
 
 <!-- ===================== CONTACTO ====================== -->
 
-<section id="newsletter" class="section-p1 section-m1">
+<section id="contacto" class="section-p1 section-m1">
     <div class="newstext">
         <h4>Suscribite al Newsletter</h4>
         <p>Recibí novedades en tu e-mail y <span>ofertas exclusivas.</span></p>
     </div>
-    <div class="form">
-        <input type="email" placeholder="Tu dirección de correo electrónico">
-        <button class="normal">Suscribirme</button>
-    </div>
+    <form class="form">
+        <input type="email" placeholder="Tu dirección de correo electrónico" required>
+        <button class="normal" type="submit">Suscribirme</button>
+    </form>
 </section>
 
 </main>
@@ -314,6 +225,7 @@
 
 </footer>
 <script src="script.js"></script>
+<div id="notificacion-contenedor"></div>
 </body>
 
 </html>
